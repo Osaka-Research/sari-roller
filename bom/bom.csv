@@ -1,0 +1,22 @@
+Item,Qty,Description,Material,Dimensions,Source,Est. Cost (INR)
+Spindle axle,1,Main rolling rod,Aluminium 6061 round bar,Ø20mm × 1400mm,Hardware store,320
+Spindle core sleeve,1,Fabric wraps onto this,PVC pipe,Ø50mm × 1380mm OD,Plumbing store,80
+Left flange,1,Fixed fabric edge guide,3D print PETG / Acrylic 6mm,Ø110mm × 15mm thick,Print/laser cut,60
+Right flange,1,Sliding fabric edge guide,3D print PETG / Acrylic 6mm,Ø110mm × 15mm thick,Print/laser cut,60
+Spring bracket (left),1,V-groove spindle seat with spring,3D print PETG,90×60×40mm,Print,40
+Spring bracket (right),1,Sliding seat — locks on rail,3D print PETG,90×60×40mm,Print,40
+Tension spring,2,Keeps spindle seated under load,Steel 0.5mm wire 20N/m,ID8mm × 40mm L,Hardware store,30
+Base rail,2,Horizontal frame rails,Aluminium extrusion 20×20mm,1400mm length,Extrusion supplier,280
+Vertical uprights,2,Supports the brackets,Aluminium extrusion 20×20mm,300mm length,Extrusion supplier,100
+Corner brackets,8,Joins rail to uprights,Aluminium die-cast,20×20 T-slot type,Extrusion supplier,120
+Rubber feet,4,Anti-slip base,Rubber,Ø25mm,Hardware store,40
+Drag brake knob,1,Friction tension adjuster,3D print PETG + M6 bolt,Ø35mm knob,Print,25
+M6 hex bolts,10,Frame assembly,Steel zinc,M6 × 12mm,Hardware store,30
+M4 hex bolts,8,Bracket assembly,Steel zinc,M4 × 16mm,Hardware store,20
+M4 hex nuts,8,Bracket assembly,Steel zinc,M4,Hardware store,15
+Washers M6,10,Load distribution,Steel zinc,M6,Hardware store,15
+T-slot nuts M6,10,For extrusion channels,Aluminium,M6 T-slot,Extrusion supplier,60
+Bearing (optional),2,Smooth spindle rotation,Steel ball bearing,608ZZ (8×22×7mm),Bearing shop,80
+Handle (optional),1,For manual cranking,3D print PETG,Ø25mm × 120mm,Print,20
+,,,,,,
+,,TOTAL ESTIMATED COST,,,,1435

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sari Roller — Flange laser-cut drawing (scale 1:2, units mm) -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 160 160"
+     width="160mm" height="160mm">
+
+  <title>Flange — Sari Roller</title>
+
+  <!-- Outer disc (cut) — Ø110mm, drawn at 1:1 -->
+  <circle cx="80" cy="80" r="55"
+          fill="none" stroke="#FF0000" stroke-width="0.5"/>
+
+  <!-- Centre bearing seat Ø22mm (cut) -->
+  <circle cx="80" cy="80" r="11"
+          fill="none" stroke="#FF0000" stroke-width="0.5"/>
+
+  <!-- Spindle bore Ø20.4mm (inner step, engrave) -->
+  <circle cx="80" cy="80" r="10.2"
+          fill="none" stroke="#0000FF" stroke-width="0.25" stroke-dasharray="1,1"/>
+
+  <!-- 4 lightening holes Ø18mm at r=30mm (cut) -->
+  <circle cx="110" cy="80" r="9" fill="none" stroke="#FF0000" stroke-width="0.5"/>
+  <circle cx="50"  cy="80" r="9" fill="none" stroke="#FF0000" stroke-width="0.5"/>
+  <circle cx="80" cy="110" r="9" fill="none" stroke="#FF0000" stroke-width="0.5"/>
+  <circle cx="80"  cy="50" r="9" fill="none" stroke="#FF0000" stroke-width="0.5"/>
+
+  <!-- Centre crosshairs (engrave) -->
+  <line x1="80" y1="25" x2="80" y2="135" stroke="#0000FF" stroke-width="0.2" stroke-dasharray="2,2"/>
+  <line x1="25" y1="80" x2="135" y2="80" stroke="#0000FF" stroke-width="0.2" stroke-dasharray="2,2"/>
+
+  <!-- Labels -->
+  <text x="5" y="148" font-family="monospace" font-size="4.5" fill="#333">
+    Flange — Ø110mm disc, 15mm thick
+  </text>
+  <text x="5" y="155" font-family="monospace" font-size="3.5" fill="#888">
+    Osaka Research — sari-roller v1
+  </text>
+</svg>
